@@ -1,0 +1,10 @@
+name = "postaltok-relay"
+main = "worker/index.js"
+compatibility_date = "2026-01-01"
+
+[[durable_objects.bindings]]
+name = "LOBBY"
+class_name = "Lobby"
+
+[observability]
+enabled = true

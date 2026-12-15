@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PostalTok</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="root">
+  <!-- First-run screen -->
+  <div id="first-run" class="panel">
+    <div class="card">
+      <div class="brand">PostalTok</div>
+      <p class="hint">Choose a username. Keys are generated automatically — no password, no email.</p>
+      <input type="text" id="username-input" placeholder="username" maxlength="32" autocomplete="off" />
+      <div class="hint" id="username-error" style="color:#ff6b6b; margin-top:8px; display:none;"></div>
+      <button id="continue-btn" class="btn">Continue</button>
+      <div class="footer">Encrypted by design. Your keys never leave this device.</div>
+    </div>
+  </div>
+
+  <!-- Main app (shown after first run) -->
+  <div id="app" class="app hidden">
+    <header class="topbar">
+      <div class="status" id="status">
+        <span class="dot dot-disconnected"></span>
+        <span id="status-text">disconnected</span>
+      </div>
+      <div class="title">PostalTok</div>
+      <button id="fingerprint-btn" class="icon-btn" title="View my public-key fingerprint">&#128274;</button>
+    </header>
+
+    <div class="split">
+      <!-- Left pane: contacts -->
+      <aside class="pane contacts-pane">
+        <div class="pane-header">
+          <span class="pane-title">Contacts</span>
+          <span class="count" id="contact-count">0</span>
+        </div>
+        <ul id="contacts-list" class="contacts-list"></ul>
+      </aside>
+
+      <!-- Right pane: chat -->
+      <section class="pane chat-pane">
+        <div class="chat-header">
+          <span id="chat-with" class="chat-with">All</span>
+          <span id="chat-with-status" class="chat-status"></span>
+        </div>
+        <div id="messages" class="messages"></div>
+        <div class="composer">
+          <input type="text" id="message-input" placeholder="Type a message…" autocomplete="off" />
+          <button id="send-btn" class="btn">Send</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- Fingerprint panel -->
+    <div id="fingerprint-panel" class="panel hidden">
+      <div class="card">
+        <div class="panel-header">Your fingerprint</div>
+        <div class="fingerprint" id="fingerprint-value">—</div>
+        <p class="hint">Share this out-of-band with a contact to verify their identity.</p>
+        <button id="close-fingerprint" class="btn">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

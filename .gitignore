@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+history/
+*.exe
+*.AppImage
+*.dmg
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+electron-builder.json

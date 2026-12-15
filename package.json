@@ -1,0 +1,25 @@
+{
+  "name": "postaltok-messenger",
+  "productName": "PostalTok",
+  "version": "1.0.0",
+  "description": "End-to-end encrypted cross-platform desktop messenger with automatic global contact discovery.",
+  "main": "main.js",
+  "author": "remshinigami",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "libsodium-wrappers": "0.8.4"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
