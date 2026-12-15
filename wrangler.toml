@@ -1,10 +1,15 @@
 name = "postaltok-relay"
 main = "worker/index.js"
 compatibility_date = "2026-01-01"
+account_id = "12b72a57e32864be784081cb6b7d4554"
 
 [[durable_objects.bindings]]
 name = "LOBBY"
 class_name = "Lobby"
+
+[exports.Lobby]
+type = "durable-object"
+storage = "sqlite"
 
 [observability]
 enabled = true

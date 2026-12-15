@@ -5,7 +5,7 @@
  * Everything else returns a plain text info page.
  */
 
-import { Lobby } from "./lobby.js";
+export { Lobby } from "./lobby.js";
 
 export default {
   async fetch(request, env) {

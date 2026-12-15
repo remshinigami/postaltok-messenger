@@ -9,7 +9,7 @@ const { Store } = require("./store.js");
 // ---------------------------------------------------------------------------
 // Relay WebSocket URL (wss only). Updated after the Cloudflare Worker is deployed.
 // ---------------------------------------------------------------------------
-const RELAY_URL = "wss://RELAY_WS_URL_PLACEHOLDER";
+const RELAY_URL = "wss://postaltok-relay.nctb-government.workers.dev/ws";
 
 // ---------------------------------------------------------------------------
 // Bootstrap libsodium
